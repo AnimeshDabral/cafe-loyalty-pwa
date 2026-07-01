@@ -1,0 +1,16 @@
+# Dependencies
+coupon-app/node_modules/
+coupon-app/dist/
+coupon-app/.env
+
+# Local development files / temporary directories
+.tempmediaStorage/
+brain/
+scratch/
+.system_generated/
+.gemini/
+
+# System Files
+.DS_Store
+Thumbs.db
+*.log

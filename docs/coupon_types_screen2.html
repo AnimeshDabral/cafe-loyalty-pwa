@@ -1,0 +1,202 @@
+
+<style>
+.wrap{display:flex;gap:20px;flex-wrap:wrap;justify-content:center;padding:16px 0}
+.phone{width:185px;border-radius:22px;border:1.5px solid var(--color-border-secondary);background:var(--color-background-secondary);overflow:hidden;font-family:var(--font-sans);flex-shrink:0}
+.ph{background:var(--color-background-primary);padding:8px 12px 6px;border-bottom:1px solid var(--color-border-tertiary)}
+.sl{font-size:9px;font-weight:500;color:var(--color-text-secondary);letter-spacing:.05em;text-transform:uppercase}
+.url{font-size:10px;color:var(--color-text-secondary);margin-top:1px}
+.pb{padding:12px 11px;display:flex;flex-direction:column;gap:7px}
+.cn{font-size:13px;font-weight:500;color:var(--color-text-primary)}
+.cs{font-size:10px;color:var(--color-text-secondary);margin-top:2px}
+.bdg{display:inline-block;font-size:9px;font-weight:500;padding:2px 7px;border-radius:20px}
+.br{background:#FCEBEB;color:#A32D2D}
+.bt{background:#E1F5EE;color:#0F6E56}
+.bp{background:#EEEDFE;color:#3C3489}
+.ba{background:#FAEEDA;color:#854F0B}
+.bk{background:#FBEAF0;color:#72243E}
+.btn{width:100%;box-sizing:border-box;background:#E24B4A;color:#fff;border:none;border-radius:7px;padding:8px;font-size:11px;font-weight:500;text-align:center}
+.dvd{height:1px;background:var(--color-border-tertiary)}
+.cc{border:1.5px solid var(--color-border-secondary);border-radius:9px;padding:9px;background:var(--color-background-primary);cursor:pointer}
+.cc.sel{border-color:#E24B4A;background:#FCEBEB}
+.cc.sel2{border-color:#534AB7;background:#EEEDFE}
+.cc.sel3{border-color:#1D9E75;background:#E1F5EE}
+.cc.sel4{border-color:#BA7517;background:#FAEEDA}
+.cc.sel5{border-color:#993556;background:#FBEAF0}
+.ct{font-size:11px;font-weight:500;color:var(--color-text-primary)}
+.cd{font-size:9px;color:var(--color-text-secondary);margin-top:2px}
+.icon{font-size:14px;margin-bottom:2px}
+.row{display:flex;justify-content:space-between;align-items:flex-start}
+.tiny{font-size:9px;color:var(--color-text-secondary);text-align:center}
+.lbl{font-size:10px;color:var(--color-text-secondary);margin-bottom:2px}
+.inp{width:100%;box-sizing:border-box;border:1px solid var(--color-border-secondary);border-radius:7px;padding:7px 9px;font-size:11px;color:var(--color-text-primary);background:var(--color-background-primary)}
+.pr{border-radius:9px;padding:10px;background:var(--color-background-primary);border:1px solid var(--color-border-tertiary)}
+.prr{display:flex;justify-content:space-between;font-size:10px;color:var(--color-text-secondary);margin-bottom:3px}
+.prt{display:flex;justify-content:space-between;font-size:12px;font-weight:500;color:var(--color-text-primary);margin-top:5px;padding-top:5px;border-top:1px solid var(--color-border-tertiary)}
+</style>
+
+<div class="wrap">
+
+  <!-- Screen 1: Entry -->
+  <div class="phone">
+    <div class="ph">
+      <div class="sl">Screen 1 · Entry</div>
+      <div class="url">yourcoupon.in/brew-cafe</div>
+    </div>
+    <div class="pb">
+      <div>
+        <div style="font-size:10px;font-weight:500;color:#E24B4A;margin-bottom:3px">☕ Brew & Co. Cafe</div>
+        <div class="cn">Claim your discount</div>
+        <div class="cs">Enter bill amount to see offers</div>
+      </div>
+      <div class="bdg br">3 free credits available</div>
+      <div class="dvd"></div>
+      <div class="lbl">Your bill amount (₹)</div>
+      <input class="inp" placeholder="e.g. 250" type="number" readonly/>
+      <div style="margin-top:4px" class="btn">See my offers →</div>
+      <div class="tiny">No app needed · Takes 30 seconds</div>
+    </div>
+  </div>
+
+  <!-- Screen 2: 5 coupon types -->
+  <div class="phone">
+    <div class="ph">
+      <div class="sl">Screen 2 · Choose offer</div>
+      <div class="url">Bill: ₹250 · 1 credit used</div>
+    </div>
+    <div class="pb">
+      <div>
+        <div class="cn">Pick one offer</div>
+        <div class="cs">Choose what suits you best</div>
+      </div>
+
+      <!-- Instant -->
+      <div class="cc sel">
+        <div class="row">
+          <div>
+            <div class="icon">⚡</div>
+            <div class="ct">10% off right now</div>
+            <div class="cd">Instant · Applied to this bill</div>
+          </div>
+          <div class="bdg br">−₹25</div>
+        </div>
+      </div>
+
+      <!-- Loyalty -->
+      <div class="cc sel2">
+        <div class="row">
+          <div>
+            <div class="icon">🔁</div>
+            <div class="ct">20% off next visit</div>
+            <div class="cd">Loyalty · Valid 30 days</div>
+          </div>
+          <div class="bdg bp">Next</div>
+        </div>
+      </div>
+
+      <!-- Referral -->
+      <div class="cc sel3">
+        <div class="row">
+          <div>
+            <div class="icon">👥</div>
+            <div class="ct">Refer & earn ₹50</div>
+            <div class="cd">Friend visits · You get ₹50 off</div>
+          </div>
+          <div class="bdg bt">Refer</div>
+        </div>
+      </div>
+
+      <!-- Combo -->
+      <div class="cc sel4">
+        <div class="row">
+          <div>
+            <div class="icon">🍰</div>
+            <div class="ct">Add dessert for ₹49</div>
+            <div class="cd">Combo · Worth ₹99</div>
+          </div>
+          <div class="bdg ba">Upgrade</div>
+        </div>
+      </div>
+
+      <!-- Social -->
+      <div class="cc sel5">
+        <div class="row">
+          <div>
+            <div class="icon">📸</div>
+            <div class="ct">Post & get 5% off</div>
+            <div class="cd">Share on Instagram · Show post</div>
+          </div>
+          <div class="bdg bk">Social</div>
+        </div>
+      </div>
+
+      <div class="btn">Claim this offer →</div>
+    </div>
+  </div>
+
+  <!-- Screen 3: Phone -->
+  <div class="phone">
+    <div class="ph">
+      <div class="sl">Screen 3 · Phone number</div>
+      <div class="url">Get your code</div>
+    </div>
+    <div class="pb">
+      <div>
+        <div class="cn">One last step</div>
+        <div class="cs">We'll send your code on WhatsApp</div>
+      </div>
+      <div class="cc sel">
+        <div class="icon">⚡</div>
+        <div class="ct">10% off right now</div>
+        <div class="cd">You save ₹25 · New total: ₹225</div>
+      </div>
+      <div class="dvd"></div>
+      <div class="lbl">Your WhatsApp number</div>
+      <input class="inp" placeholder="+91 98765 43210" readonly/>
+      <div style="margin-top:4px" class="btn">Send my code</div>
+      <div class="tiny">Only used to send this code</div>
+    </div>
+  </div>
+
+  <!-- Screen 4: Code entry -->
+  <div class="phone">
+    <div class="ph">
+      <div class="sl">Screen 4 · Enter code</div>
+      <div class="url">Check your WhatsApp</div>
+    </div>
+    <div class="pb">
+      <div>
+        <div class="cn">Enter your code</div>
+        <div class="cs">Sent to +91 98•••••210</div>
+      </div>
+      <div style="background:#FCEBEB;border-radius:7px;padding:8px;font-size:10px;color:#A32D2D">
+        📱 Code sent on WhatsApp
+      </div>
+      <div class="lbl">Paste code here</div>
+      <input class="inp" placeholder="· · · · · ·" style="font-size:16px;letter-spacing:5px;text-align:center" readonly/>
+      <div style="margin-top:4px" class="btn">Apply code</div>
+      <div class="tiny">Code expires in 10 minutes</div>
+    </div>
+  </div>
+
+  <!-- Screen 5: Success -->
+  <div class="phone">
+    <div class="ph">
+      <div class="sl">Screen 5 · Success</div>
+      <div class="url">Show this at the counter</div>
+    </div>
+    <div class="pb">
+      <div style="font-size:28px;text-align:center;margin:4px 0">✅</div>
+      <div style="font-size:13px;font-weight:500;color:var(--color-text-primary);text-align:center">Discount applied!</div>
+      <div class="tiny" style="margin-bottom:2px">Show this screen at the counter</div>
+      <div class="dvd"></div>
+      <div class="pr">
+        <div class="prr"><span>Original bill</span><span>₹250</span></div>
+        <div class="prr" style="color:#A32D2D"><span>10% off (instant)</span><span>−₹25</span></div>
+        <div class="prt"><span>Pay now</span><span>₹225</span></div>
+      </div>
+      <div class="tiny">Pay via GPay, PhonePe, cash or card</div>
+      <div class="tiny" style="margin-top:2px">2 free credits remaining</div>
+    </div>
+  </div>
+
+</div>
